@@ -390,41 +390,6 @@ Firebase acts as the communication layer between the IoT hardware and the softwa
 
 ![Sensor Output](screenshots/sensor-output.png)
 
-# 📸 Application Screenshots
-
-## Hardware Setup
-
-![Hardware Setup](screenshots/hardware-setup.jpg)
-
----
-
-## Circuit Diagram
-
-![Circuit Diagram](screenshots/circuit-diagram.png)
-
----
-
-## Firebase Dashboard
-
-![Firebase Dashboard](screenshots/firebase-dashboard.png)
-
----
-
-## Soil Monitoring Dashboard
-
-![Soil Monitoring Dashboard](screenshots/soil-monitoring-dashboard.jpg)
-
----
-
-## Crop Prediction Interface
-
-![Crop Prediction Interface](screenshots/crop-prediction-interface.jpg)
-
----
-
-## Sensor Output
-
-![Sensor Output](screenshots/sensor-output.png)
 
 # ⚙️ Installation
 
